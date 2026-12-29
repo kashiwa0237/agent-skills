@@ -1,6 +1,6 @@
 {
   "name": "kashiwa0237-agent-skills",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Personal curated collection of practical AI Agent Skills distilled from real-world shipping workflows.",
   "author": {
     "name": "kashiwa0237",
@@ -27,6 +27,16 @@
       "id": "release-and-ops",
       "name": "Release Engineering & Open Source",
       "description": "Comment stripping, privacy auditing, and safe GitHub publishing pipelines."
+    },
+    {
+      "id": "multi-agent-engineering",
+      "name": "Multi-Agent Systems & Bot Ops",
+      "description": "LangGraph hybrid orchestration, Feishu WebSocket bots, systemd deployment, and LBS toolkits."
+    },
+    {
+      "id": "data-decision",
+      "name": "Statistical Scoring & Decision Engines",
+      "description": "Bayesian rating smoothing, outlier price cleaning, and MAUT multi-attribute utility ranking."
     }
   ],
   "skills": [
@@ -68,6 +78,38 @@
       "version": "1.0.0",
       "path": "skills/release-and-ops/safe-release-and-github-ship",
       "description": "Dual-directory release isolation, lexer-based comment stripping, privacy/path auditing, and safe GitHub publishing.",
+      "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
+    },
+    {
+      "name": "langgraph-hybrid-orchestration",
+      "category": "multi-agent-engineering",
+      "version": "1.0.0",
+      "path": "skills/multi-agent-engineering/langgraph-hybrid-orchestration",
+      "description": "Low-cost LangGraph hybrid multi-agent orchestration with intent routing, fan-out/fan-in concurrency, bounded retry loops, and JSONL token logging.",
+      "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
+    },
+    {
+      "name": "feishu-websocket-bot-ship",
+      "category": "multi-agent-engineering",
+      "version": "1.0.0",
+      "path": "skills/multi-agent-engineering/feishu-websocket-bot-ship",
+      "description": "Zero-port Feishu WebSocket bot engineering, Card Schema 2.0 rendering, and Ubuntu systemd 24/7 daemon deployment.",
+      "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
+    },
+    {
+      "name": "statistical-scoring-and-maut",
+      "category": "data-decision",
+      "version": "1.0.0",
+      "path": "skills/data-decision/statistical-scoring-and-maut",
+      "description": "Cross-platform Bayesian rating smoothing, price outlier trimming, and MAUT multi-attribute utility ranking for Agent decision engines.",
+      "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
+    },
+    {
+      "name": "amap-lbs-commute-toolkit",
+      "category": "multi-agent-engineering",
+      "version": "1.0.0",
+      "path": "skills/multi-agent-engineering/amap-lbs-commute-toolkit",
+      "description": "Rate-limited Amap Web Service LBS client with QPS backoff, municipality fallback, Haversine pre-filtering, and 4-mode commute calculation.",
       "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
     }
   ]
