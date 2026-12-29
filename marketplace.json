@@ -1,7 +1,7 @@
 {
   "name": "kashiwa0237-agent-skills",
-  "version": "1.2.0",
-  "description": "Personal curated collection of practical AI Agent Skills distilled from real-world shipping workflows.",
+  "version": "1.3.0",
+  "description": "Personal curated collection of practical AI Agent, LLM Engineering, and Data Science Skills distilled from real-world shipping workflows.",
   "author": {
     "name": "kashiwa0237",
     "github": "kashiwa0237"
@@ -30,18 +30,28 @@
     },
     {
       "id": "multi-agent-engineering",
-      "name": "Multi-Agent Systems & Bot Ops",
-      "description": "LangGraph hybrid orchestration, Feishu WebSocket bots, systemd deployment, and LBS toolkits."
+      "name": "Multi-Agent Systems, MCP Tooling & Hybrid RAG",
+      "description": "LangGraph hybrid orchestration, MCP server engineering, Hybrid RRF RAG with decayed agentic memory, Feishu bots, and LBS toolkits."
     },
     {
       "id": "data-decision",
-      "name": "Analytical Warehousing, Scoring & Data Visualization",
-      "description": "Out-of-core DuckDB sampling, MySQL 8.0 analytical warehousing, Bayesian/MAUT decision scoring, and publication-grade Matplotlib styling."
+      "name": "Exploratory Data Analysis, Time-Series, Warehousing & Viz",
+      "description": "Automated EDA & leakage/PSI auditing, walk-forward time-series & MAD/CUSUM anomaly detection, DuckDB/MySQL warehousing, MAUT scoring, and Nature/Economist Matplotlib styling."
     },
     {
       "id": "causal-and-uplift-ml",
       "name": "Causal Inference, A/B Testing & Uplift ML",
       "description": "Econometric A/B guardrails (SRM/SMD), 2SLS IV non-compliance correction, CUPED variance reduction, X-Learner, and PyTorch counterfactual networks."
+    },
+    {
+      "id": "llm-training-and-serving",
+      "name": "LLM Fine-Tuning, Post-Training Alignment & vLLM Serving",
+      "description": "VRAM budgeting, SFT/QLoRA hygiene, DPO/GRPO anti-collapse recipes, position-debiased LLM-as-a-Judge evaluation, and vLLM PagedAttention KV-Cache capacity planning."
+    },
+    {
+      "id": "prompt-and-dialogue-engineering",
+      "name": "Context Engineering, Structured Prompts & Multi-Turn Dialogue",
+      "description": "Prefix-cache friendly prompt architecture, lexer-based JSON output repair, anchored multi-turn context compression, progressive slot elicitation, and anti-sycophancy guardrails."
     }
   ],
   "skills": [
@@ -102,14 +112,6 @@
       "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
     },
     {
-      "name": "statistical-scoring-and-maut",
-      "category": "data-decision",
-      "version": "1.0.0",
-      "path": "skills/data-decision/statistical-scoring-and-maut",
-      "description": "Cross-platform Bayesian rating smoothing, price outlier trimming, and MAUT multi-attribute utility ranking for Agent decision engines.",
-      "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
-    },
-    {
       "name": "amap-lbs-commute-toolkit",
       "category": "multi-agent-engineering",
       "version": "1.0.0",
@@ -118,11 +120,59 @@
       "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
     },
     {
+      "name": "mcp-server-and-resilient-tool-use",
+      "category": "multi-agent-engineering",
+      "version": "1.0.0",
+      "path": "skills/multi-agent-engineering/mcp-server-and-resilient-tool-use",
+      "description": "Agent-centric MCP server architecture with composite workflow tools, lean flat JSON schemas, response circuit breakers, and actionable self-healing error guidance.",
+      "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
+    },
+    {
+      "name": "hybrid-rag-and-agentic-memory",
+      "category": "multi-agent-engineering",
+      "version": "1.0.0",
+      "path": "skills/multi-agent-engineering/hybrid-rag-and-agentic-memory",
+      "description": "Contextual breadcrumb chunking, Dense + BM25 weighted RRF fusion, reranker relevance cutoffs, half-life decayed episodic memory, and Recall/MRR/NDCG evaluation.",
+      "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
+    },
+    {
+      "name": "statistical-scoring-and-maut",
+      "category": "data-decision",
+      "version": "1.0.0",
+      "path": "skills/data-decision/statistical-scoring-and-maut",
+      "description": "Cross-platform Bayesian rating smoothing, price outlier trimming, and MAUT multi-attribute utility ranking for Agent decision engines.",
+      "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
+    },
+    {
       "name": "duckdb-mysql-analytical-warehouse",
       "category": "data-decision",
       "version": "1.0.0",
       "path": "skills/data-decision/duckdb-mysql-analytical-warehouse",
       "description": "Out-of-core DuckDB deterministic stratified sampling, MySQL 8.0 4-layer analytical warehouse auditing, and cold-start endpoint feature engineering.",
+      "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
+    },
+    {
+      "name": "publication-grade-data-viz",
+      "category": "data-decision",
+      "version": "1.0.0",
+      "path": "skills/data-decision/publication-grade-data-viz",
+      "description": "Economist/Nature-inspired colorblind-safe Matplotlib theme, 3-tier editorial headers/footers, and zero-overlap causal chart patterns.",
+      "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
+    },
+    {
+      "name": "automated-eda-and-leakage-audit",
+      "category": "data-decision",
+      "version": "1.0.0",
+      "path": "skills/data-decision/automated-eda-and-leakage-audit",
+      "description": "Pre-modeling EDA gate covering primary-key grain checks, MNAR informative missingness tests, univariate target leakage radar, fixed-bin PSI drift, and matrix VIF.",
+      "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
+    },
+    {
+      "name": "time-series-forecast-and-anomaly",
+      "category": "data-decision",
+      "version": "1.0.0",
+      "path": "skills/data-decision/time-series-forecast-and-anomaly",
+      "description": "Embargoed walk-forward time-series validation, scale-free MASE/WAPE benchmarking, seasonal Hampel-MAD spike detection, and two-sided Page's CUSUM changepoints.",
       "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
     },
     {
@@ -142,11 +192,35 @@
       "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
     },
     {
-      "name": "publication-grade-data-viz",
-      "category": "data-decision",
+      "name": "llm-sft-lora-and-dpo-alignment",
+      "category": "llm-training-and-serving",
       "version": "1.0.0",
-      "path": "skills/data-decision/publication-grade-data-viz",
-      "description": "Economist/Nature-inspired colorblind-safe Matplotlib theme, 3-tier editorial headers/footers, and zero-overlap causal chart patterns.",
+      "path": "skills/llm-training-and-serving/llm-sft-lora-and-dpo-alignment",
+      "description": "4D GPU VRAM budget estimator, SFT completion-only masking & EOS hygiene, eval decontamination audit, and anti-collapse DPO/GRPO alignment recipes.",
+      "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
+    },
+    {
+      "name": "llm-eval-benchmark-and-vllm-serve",
+      "category": "llm-training-and-serving",
+      "version": "1.0.0",
+      "path": "skills/llm-training-and-serving/llm-eval-benchmark-and-vllm-serve",
+      "description": "Position-swapped pairwise LLM-as-a-Judge evaluation with Bootstrap CIs, FP8/AWQ quantization selection, and exact vLLM GQA KV-Cache concurrency planning.",
+      "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
+    },
+    {
+      "name": "context-and-prompt-architecture",
+      "category": "prompt-and-dialogue-engineering",
+      "version": "1.0.0",
+      "path": "skills/prompt-and-dialogue-engineering/context-and-prompt-architecture",
+      "description": "Prefix KV-Cache safe context ordering, XML boundary isolation, reasoning-before-verdict schema design, and deterministic lexer-based JSON output repair.",
+      "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
+    },
+    {
+      "name": "multi-turn-dialogue-and-anti-drift",
+      "category": "prompt-and-dialogue-engineering",
+      "version": "1.0.0",
+      "path": "skills/prompt-and-dialogue-engineering/multi-turn-dialogue-and-anti-drift",
+      "description": "3-tier multi-turn context compression with pinned contracts & state ledgers, entropy-driven progressive slot elicitation, and anti-sycophancy verification.",
       "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
     }
   ]
