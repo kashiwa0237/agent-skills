@@ -1,6 +1,6 @@
 {
   "name": "kashiwa0237-agent-skills",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Personal curated collection of practical AI Agent Skills distilled from real-world shipping workflows.",
   "author": {
     "name": "kashiwa0237",
@@ -35,8 +35,13 @@
     },
     {
       "id": "data-decision",
-      "name": "Statistical Scoring & Decision Engines",
-      "description": "Bayesian rating smoothing, outlier price cleaning, and MAUT multi-attribute utility ranking."
+      "name": "Analytical Warehousing, Scoring & Data Visualization",
+      "description": "Out-of-core DuckDB sampling, MySQL 8.0 analytical warehousing, Bayesian/MAUT decision scoring, and publication-grade Matplotlib styling."
+    },
+    {
+      "id": "causal-and-uplift-ml",
+      "name": "Causal Inference, A/B Testing & Uplift ML",
+      "description": "Econometric A/B guardrails (SRM/SMD), 2SLS IV non-compliance correction, CUPED variance reduction, X-Learner, and PyTorch counterfactual networks."
     }
   ],
   "skills": [
@@ -110,6 +115,38 @@
       "version": "1.0.0",
       "path": "skills/multi-agent-engineering/amap-lbs-commute-toolkit",
       "description": "Rate-limited Amap Web Service LBS client with QPS backoff, municipality fallback, Haversine pre-filtering, and 4-mode commute calculation.",
+      "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
+    },
+    {
+      "name": "duckdb-mysql-analytical-warehouse",
+      "category": "data-decision",
+      "version": "1.0.0",
+      "path": "skills/data-decision/duckdb-mysql-analytical-warehouse",
+      "description": "Out-of-core DuckDB deterministic stratified sampling, MySQL 8.0 4-layer analytical warehouse auditing, and cold-start endpoint feature engineering.",
+      "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
+    },
+    {
+      "name": "ab-testing-and-econometric-causal",
+      "category": "causal-and-uplift-ml",
+      "version": "1.0.0",
+      "path": "skills/causal-and-uplift-ml/ab-testing-and-econometric-causal",
+      "description": "Industrial A/B randomization guardrails (SRM, SMD, Propensity AUC), 2SLS IV LATE non-compliance correction, CUPED traffic saving, and HTE interactions.",
+      "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
+    },
+    {
+      "name": "uplift-modeling-and-counterfactual-dl",
+      "category": "causal-and-uplift-ml",
+      "version": "1.0.0",
+      "path": "skills/causal-and-uplift-ml/uplift-modeling-and-counterfactual-dl",
+      "description": "Calibrated RF X-Learner for imbalanced trials, PyTorch TARNet/DragonNet shared-representation networks for sparse conversions, sleeping-dog filtering, and Pareto ROI simulation.",
+      "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
+    },
+    {
+      "name": "publication-grade-data-viz",
+      "category": "data-decision",
+      "version": "1.0.0",
+      "path": "skills/data-decision/publication-grade-data-viz",
+      "description": "Economist/Nature-inspired colorblind-safe Matplotlib theme, 3-tier editorial headers/footers, and zero-overlap causal chart patterns.",
       "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
     }
   ]
