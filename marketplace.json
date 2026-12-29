@@ -1,0 +1,74 @@
+{
+  "name": "kashiwa0237-agent-skills",
+  "version": "1.0.0",
+  "description": "Personal curated collection of practical AI Agent Skills distilled from real-world shipping workflows.",
+  "author": {
+    "name": "kashiwa0237",
+    "github": "kashiwa0237"
+  },
+  "license": "MIT",
+  "categories": [
+    {
+      "id": "product-planning",
+      "name": "Product Planning & Feasibility",
+      "description": "Pre-build feasibility gates, competitor research, and MVP scoping."
+    },
+    {
+      "id": "browser-extensions",
+      "name": "Browser Extensions & Local AI",
+      "description": "Firefox MV3 store compliance, offline WebAssembly OCR, and extension engineering."
+    },
+    {
+      "id": "frontend-ux",
+      "name": "Frontend UX & CJK Interaction",
+      "description": "IME-safe input handling, Shadow DOM overlays, and Simplified/Traditional Chinese matching."
+    },
+    {
+      "id": "release-and-ops",
+      "name": "Release Engineering & Open Source",
+      "description": "Comment stripping, privacy auditing, and safe GitHub publishing pipelines."
+    }
+  ],
+  "skills": [
+    {
+      "name": "project-feasibility-gate",
+      "category": "product-planning",
+      "version": "1.1.0",
+      "path": "skills/product-planning/project-feasibility-gate",
+      "description": "Pre-build feasibility, difficulty, necessity, and competitor analysis gate before writing code.",
+      "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
+    },
+    {
+      "name": "firefox-mv3-amo-ship",
+      "category": "browser-extensions",
+      "version": "1.0.0",
+      "path": "skills/browser-extensions/firefox-mv3-amo-ship",
+      "description": "Firefox Manifest V3 engineering pitfalls and Mozilla Add-ons (AMO) first-try approval guide.",
+      "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
+    },
+    {
+      "name": "offline-wasm-ocr-web",
+      "category": "browser-extensions",
+      "version": "1.0.0",
+      "path": "skills/browser-extensions/offline-wasm-ocr-web",
+      "description": "Offline browser WebAssembly OCR with viewport screenshot cropping, dark-cover bright-text extraction, and zero-idle memory recycling.",
+      "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
+    },
+    {
+      "name": "cjk-ime-safe-overlay-ui",
+      "category": "frontend-ux",
+      "version": "1.0.0",
+      "path": "skills/frontend-ux/cjk-ime-safe-overlay-ui",
+      "description": "CJK IME composition protection, non-invasive Shadow DOM highlight overlays, and equal-length SC/TC bidirectional matching.",
+      "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
+    },
+    {
+      "name": "safe-release-and-github-ship",
+      "category": "release-and-ops",
+      "version": "1.0.0",
+      "path": "skills/release-and-ops/safe-release-and-github-ship",
+      "description": "Dual-directory release isolation, lexer-based comment stripping, privacy/path auditing, and safe GitHub publishing.",
+      "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
+    }
+  ]
+}
