@@ -7,6 +7,7 @@
 | **[offline-wasm-ocr-web](./skills/browser-extensions/offline-wasm-ocr-web/SKILL.md)** | 解决离线 WebAssembly OCR 在网页场景中的防盗链、深色封面漏检、中文空格与高内存占用问题 |
 | **[cjk-ime-safe-overlay-ui](./skills/frontend-ux/cjk-ime-safe-overlay-ui/SKILL.md)** | 保护中文拼音输入法不被打断，实现 Shadow DOM 零侵入高亮与简繁双向等长匹配标注 |
 | **[safe-release-and-github-ship](./skills/release-and-ops/safe-release-and-github-ship/SKILL.md)** | 开发/发布双目录隔离、词法级安全去注释、开源前隐私路径审计与终端安全推送 GitHub |
+| **[agent-local-to-cloud-ship](./skills/release-and-ops/agent-local-to-cloud-ship/SKILL.md)** | AI Agent 从 Notebook 本地验证到模块化拆分、零密钥打包、Ubuntu systemd 7×24 上线及 PowerShell-GitHub 双向同步 |
 | **[langgraph-hybrid-orchestration](./skills/multi-agent-engineering/langgraph-hybrid-orchestration/SKILL.md)** | LangGraph 低成本混合多智能体编排：入口快慢分流、并发 Fan-out/Fan-in、条件回环与 Token 成本监控 |
 | **[feishu-websocket-bot-ship](./skills/multi-agent-engineering/feishu-websocket-bot-ship/SKILL.md)** | 飞书 WebSocket 零公网端口长连接机器人开发、Card Schema 2.0 卡片渲染与 Ubuntu systemd 7×24 云端守护部署 |
 | **[amap-lbs-commute-toolkit](./skills/multi-agent-engineering/amap-lbs-commute-toolkit/SKILL.md)** | 高德地图 LBS 3 QPS 限流重试客户端、直辖市逆地理兼容、球面距离预筛与四维通勤耗时核算 |

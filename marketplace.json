@@ -1,6 +1,6 @@
 {
   "name": "kashiwa0237-agent-skills",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "Personal curated collection of practical AI Agent, LLM Engineering, and Data Science Skills distilled from real-world shipping workflows.",
   "author": {
     "name": "kashiwa0237",
@@ -93,6 +93,14 @@
       "version": "1.0.0",
       "path": "skills/release-and-ops/safe-release-and-github-ship",
       "description": "Dual-directory release isolation, lexer-based comment stripping, privacy/path auditing, and safe GitHub publishing.",
+      "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
+    },
+    {
+      "name": "agent-local-to-cloud-ship",
+      "category": "release-and-ops",
+      "version": "1.0.0",
+      "path": "skills/release-and-ops/agent-local-to-cloud-ship",
+      "description": "End-to-end workflow from Jupyter Agent prototype to modular src/ architecture, zero-secret packaging, Ubuntu systemd 24/7 deployment, and PowerShell-GitHub skill sync.",
       "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
     },
     {
