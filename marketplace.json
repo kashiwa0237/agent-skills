@@ -1,6 +1,6 @@
 {
   "name": "kashiwa0237-agent-skills",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "description": "Personal curated collection of practical AI Agent, LLM Engineering, and Data Science Skills distilled from real-world shipping workflows.",
   "author": {
     "name": "kashiwa0237",
@@ -141,6 +141,14 @@
       "version": "1.0.0",
       "path": "skills/multi-agent-engineering/hybrid-rag-and-agentic-memory",
       "description": "Contextual breadcrumb chunking, Dense + BM25 weighted RRF fusion, reranker relevance cutoffs, half-life decayed episodic memory, and Recall/MRR/NDCG evaluation.",
+      "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
+    },
+    {
+      "name": "bilibili-video-spoiler-pipeline",
+      "category": "multi-agent-engineering",
+      "version": "1.0.0",
+      "path": "skills/multi-agent-engineering/bilibili-video-spoiler-pipeline",
+      "description": "Zero-GPU Bilibili long-video 3-way search, official subtitle probing, multi-part uniform sampling, free cloud ASR fallback, and multi-season Map-Reduce plot synthesis.",
       "compatibleTools": ["Antigravity", "Claude Code", "Cursor", "Codex"]
     },
     {

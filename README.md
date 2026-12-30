@@ -13,6 +13,7 @@
 | **[amap-lbs-commute-toolkit](./skills/multi-agent-engineering/amap-lbs-commute-toolkit/SKILL.md)** | 高德地图 LBS 3 QPS 限流重试客户端、直辖市逆地理兼容、球面距离预筛与四维通勤耗时核算 |
 | **[mcp-server-and-resilient-tool-use](./skills/multi-agent-engineering/mcp-server-and-resilient-tool-use/SKILL.md)** | 生产级 MCP Server 构建：工作流复合工具粒度权衡、扁平低 Token Schema、响应体积断路器与可行动自愈错误 |
 | **[hybrid-rag-and-agentic-memory](./skills/multi-agent-engineering/hybrid-rag-and-agentic-memory/SKILL.md)** | 混合检索增强（Dense + BM25 RRF 融合 + Rerank 熔断）、抗冲突三层时间衰减 Agent 记忆与 Recall/MRR/NDCG 评测 |
+| **[bilibili-video-spoiler-pipeline](./skills/multi-agent-engineering/bilibili-video-spoiler-pipeline/SKILL.md)** | B 站长视频零成本三路搜片、官方字幕探针、多分 P 均匀采样、免费云端 ASR 兜底与多季 Map-Reduce 脱水引擎 |
 | **[statistical-scoring-and-maut](./skills/data-decision/statistical-scoring-and-maut/SKILL.md)** | 面向 Agent 决策层的跨平台贝叶斯口碑平滑、基准价区间截尾去噪与 MAUT 多属性效用量化排序 |
 | **[duckdb-mysql-analytical-warehouse](./skills/data-decision/duckdb-mysql-analytical-warehouse/SKILL.md)** | 千万级大表 DuckDB 核外确定性分层抽样、MySQL 8.0 四层数仓防错位审计与匿名特征冷启动信号挖掘 |
 | **[publication-grade-data-viz](./skills/data-decision/publication-grade-data-viz/SKILL.md)** | 《经济学人》/ Nature 级 Matplotlib 色盲友好学术配色、三段式结论版式与五大因果商业标准图式规范 |
